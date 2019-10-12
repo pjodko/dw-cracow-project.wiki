@@ -7,7 +7,7 @@ Pracuję od jakiegoś czasu nad zamianą listy składników z przepisów kuchenn
 
 Później zdałem sobie sprawę, że składniki z różnych stron muszą odnosić się do tego samegu produktu, czyli prawie jak entity linking. I tutaj trafiłem na drugi inspirujący artykuł: https://medium.com/walmartlabs/product-matching-in-ecommerce-4f19b6aebaca
 
-## Projekt "Sejm"
+## Projekt "Parliament"
 
 Z tego, co na szybko zbadałem, temat był atakowany ostatnio w 2015 roku. W sumie, trzeba by sprawdzić czy inicjatorzy poprzednich przedsięwzięć nie mieli od tamtego czasu wypadków, lub nie siedzą w więzieniach za podatki itp... ;)
 
@@ -32,7 +32,7 @@ Przede wszystkim możliwość zobaczenia detalicznej informacji o głosowaniach 
 - NLP: klasyfikacja tematów głosowania. Prawo-lewo, konserwatywne-liberalne.
 - którzy posłowie prawdopodobnie opuszczą szeregi swojej partii?
 - do której partii dołączą?
-- jak będą głosować - robimy to dla zabawy/nauki - porażka mile widziana
+- jak będą głosować - robimy to dla zabawy/nauki - porażka mile widziana (mam na myśli nasz projekt, przecież nie to co się dzieje w Parlamencie...)
 
 ### Linki
 
