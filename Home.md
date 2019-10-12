@@ -18,6 +18,8 @@ https://www.sejm.gov.pl/Sejm8.nsf/agent.xsp?symbol=posglos&NrKadencji=8
 
 Dane mogą być odkładane na git do csv, lub bazy danych, może BQ?
 
+Extra: wystawić te dane przez REST.
+
 ### Raporty
 
 Przede wszystkim możliwość zobaczenia detalicznej informacji o głosowaniach posłów. Wizualizacje.
