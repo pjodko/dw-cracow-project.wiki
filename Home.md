@@ -1,6 +1,12 @@
 
 ## Projekt "Tomato"
 
+https://dataworkshopclub.slack.com/archives/CG4GTUHRP/p1568191661024900?thread_ts=1568056064.023500&cid=CG4GTUHRP
+
+Pracuję od jakiegoś czasu nad zamianą listy składników z przepisów kuchennych na listę zakupów produktów z eTesco. Zahacza o NLP, aczkolwiek sporym wyzwaniem dla mnie jest język polski tutaj. Do pracy nad tym zainspirował mnie początkowo artykuł z NYT: https://open.blogs.nytimes.com/2015/04/09/extracting-structured-data-from-recipes-using-conditional-random-fields/
+
+Później zdałem sobie sprawę, że składniki z różnych stron muszą odnosić się do tego samegu produktu, czyli prawie jak entity linking. I tutaj trafiłem na drugi inspirujący artykuł: https://medium.com/walmartlabs/product-matching-in-ecommerce-4f19b6aebaca
+
 ## Projekt "Sejm"
 
 Z tego, co na szybko zbadałem, temat był atakowany ostatnio w 2015 roku. W sumie, trzeba by sprawdzić czy inicjatorzy poprzednich przedsięwzięć nie mieli od tamtego czasu wypadków, lub nie siedzą w więzieniach za podatki itp... ;)
