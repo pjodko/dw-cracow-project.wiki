@@ -37,16 +37,22 @@ Przede wszystkim możliwość zobaczenia detalicznej informacji o głosowaniach 
 ### Linki
 
 http://smarterpoland.pl/index.php/2015/09/jak-oni-glosowali-mini-data-hackaton-26-09-2015/
+
 https://mojepanstwo.pl
 
 trochę kodu, ale w R:
+
 https://github.com/mi2-warsaw/sejmRP/tree/master/sejmRP
 
 Analizy, wizualizacje:
+
 https://marcinciura.wordpress.com/2015/07/01/the-vector-space-of-the-polish-parliament-in-pictures/
+
 https://biokompost.wordpress.com/2011/10/01/statystyczna-mapa-sejmu/
 
 Dyskusja o API (-7 lat):
+
 https://www.wykop.pl/link/810505/api-polskiego-sejmu/
+
 https://www.spidersweb.pl/2015/01/parlament-aplikacja.html
 
