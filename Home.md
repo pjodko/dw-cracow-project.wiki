@@ -9,6 +9,16 @@ Później zdałem sobie sprawę, że składniki z różnych stron muszą odnosi�
 
 ## Projekt "Parliament"
 
+### Problem
+
+Po pobierznym zbadaniu tematu...
+
+- Brak łatwodostępnych i czytelnych danych o pośle:
+    - Profil Analityczny - na co głosował, na co nie
+    - Profil Syntetyczny - z którą stroną sceny sympatyzuje; w jakie tematy się angażuje (ekonomia, społeczne, ekologia, itp)
+
+### Inne rozwiązania
+
 Z tego, co na szybko zbadałem, temat był atakowany ostatnio w 2015 roku. W sumie, trzeba by sprawdzić czy inicjatorzy poprzednich przedsięwzięć nie mieli od tamtego czasu wypadków, lub nie siedzą w więzieniach za podatki itp... ;)
 
 ### Dane
@@ -28,10 +38,11 @@ Przede wszystkim możliwość zobaczenia detalicznej informacji o głosowaniach 
 
 - zmierzona przynależność posłów do ugrupowania
 - ocena poglądów posła, np na podstawie tego kiedy głosował przeciwnie do swojego ugrupowania, lub dziwnie zniknął (oddał głos w poprzedzającym i następnym głosowaniu, ale w problematycznej sprawie nie) itp
+- Wykrywanie tematów "trudnych", czyli kiedy posłowie nagle zniknęli na chwilę, lub wstrzymali się.
 
 ### ML
 
-- NLP: klasyfikacja tematów głosowania. Prawo-lewo, konserwatywne-liberalne.
+- NLP: klasyfikacja tematów głosowania. Prawo-lewo, konserwatywne-liberalne; ekonomia-ekologia-społeczne-systemowe-zdrowie-edukacja etc.
 - którzy posłowie prawdopodobnie opuszczą szeregi swojej partii?
 - do której partii dołączą?
 - jak będą głosować - robimy to dla zabawy/nauki - porażka mile widziana (mam na myśli nasz projekt, przecież nie to co się dzieje w Parlamencie...)
@@ -57,4 +68,3 @@ Dyskusja o API (-7 lat):
 https://www.wykop.pl/link/810505/api-polskiego-sejmu/
 
 https://www.spidersweb.pl/2015/01/parlament-aplikacja.html
-
