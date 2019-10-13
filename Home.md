@@ -30,7 +30,7 @@ Dane mogą być odkładane na git do csv, lub bazy danych, może BQ?
 
 Extra: wystawić te dane przez API.
 
-### Analiza
+### Data Science
 
 - Przede wszystkim, możliwość zobaczenia detalicznej informacji o głosowaniach posłów. W jakich tematach się udziela, itp. Wizualizacje.
 - zmierzona przynależność posłów do ugrupowania
