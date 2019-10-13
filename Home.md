@@ -28,14 +28,11 @@ https://www.sejm.gov.pl/Sejm8.nsf/agent.xsp?symbol=posglos&NrKadencji=8
 
 Dane mogą być odkładane na git do csv, lub bazy danych, może BQ?
 
-Extra: wystawić te dane przez REST.
-
-### Raporty
-
-Przede wszystkim możliwość zobaczenia detalicznej informacji o głosowaniach posłów. Wizualizacje.
+Extra: wystawić te dane przez API.
 
 ### Analiza
 
+- Przede wszystkim, możliwość zobaczenia detalicznej informacji o głosowaniach posłów. Wizualizacje.
 - zmierzona przynależność posłów do ugrupowania
 - ocena poglądów posła, np na podstawie tego kiedy głosował przeciwnie do swojego ugrupowania, lub dziwnie zniknął (oddał głos w poprzedzającym i następnym głosowaniu, ale w problematycznej sprawie nie) itp
 - Wykrywanie tematów "trudnych", czyli kiedy posłowie nagle zniknęli na chwilę, lub wstrzymali się.
