@@ -32,7 +32,7 @@ Extra: wystawić te dane przez API.
 
 ### Analiza
 
-- Przede wszystkim, możliwość zobaczenia detalicznej informacji o głosowaniach posłów. Wizualizacje.
+- Przede wszystkim, możliwość zobaczenia detalicznej informacji o głosowaniach posłów. W jakich tematach się udziela, itp. Wizualizacje.
 - zmierzona przynależność posłów do ugrupowania
 - ocena poglądów posła, np na podstawie tego kiedy głosował przeciwnie do swojego ugrupowania, lub dziwnie zniknął (oddał głos w poprzedzającym i następnym głosowaniu, ale w problematycznej sprawie nie) itp
 - Wykrywanie tematów "trudnych", czyli kiedy posłowie nagle zniknęli na chwilę, lub wstrzymali się.
