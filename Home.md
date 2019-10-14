@@ -1,4 +1,7 @@
 
+Project pages:
+https://horizoncrafts.github.io/dw-cracow-project/
+
 ## Projekt "Tomato"
 
 https://dataworkshopclub.slack.com/archives/CG4GTUHRP/p1568191661024900?thread_ts=1568056064.023500&cid=CG4GTUHRP
