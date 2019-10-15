@@ -34,6 +34,11 @@ zakupów?
 * **Produkty**: [frisco.pl](https://frisco.pl) ([dump](https://commerce.frisco.pl/api/integration/feeds/public?language=pl) 
   udostępniany przez firmę)
 
+### ML
+
+- **Custom entity extraction**: liczby, jednostki, produkty i reszta w jakiś sposób muszą być wyciągnięte.
+- **Entity linking**:  Skąd wiemy, że "pomidory" i "dojrzałe pomidory" są o tym samym produkcie? Albo jak łączymy składnik z encją produktu? W jaki sposób odróżniamy, ze pomidory i puszka pomidorów odnoszą się do różnych produktów?
+
 ### Wyzwania
 
 * **Niejednoznaczność**:
@@ -54,8 +59,7 @@ zakupów?
    
 * **Język polski**
   
-  - Wiele rozwiązań 
-
+  - Niektóre elementy NLP wymagają dobrego wsparcie do shallow parsing, np. CRF wymaga POS tagging, a nie znalazłem dobrych darmowych narzędzi w Pythonie, które to robią.
 
 ### Dotychczasowe efekty
 
